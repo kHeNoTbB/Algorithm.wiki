@@ -4,6 +4,9 @@
 * [이친수](https://github.com/kHeNoTbB/Algorithm/blob/master/baekjoon/2193.c)
 * [연속합](https://github.com/kHeNoTbB/Algorithm/blob/master/baekjoon/1912.c)
 
+---
+
+
 ### Exhaustive Search(완전탐색)
 ##### Brute-force
 * [한수](https://github.com/kHeNoTbB/Algorithm/blob/master/baekjoon/1065.c)
